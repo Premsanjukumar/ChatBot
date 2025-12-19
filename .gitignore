@@ -33,9 +33,10 @@ Thumbs.db
 # *.wav
 # *.mp3
 
-# Model files (optional - uncomment if models are too large)
-# *.pt
-# *.pth
-# saved_models/
+# Model files (too large for GitHub)
+*.pt
+*.pth
+**/saved_models/
+**/pretrained.pt
 
 
